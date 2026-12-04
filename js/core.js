@@ -26,12 +26,10 @@ export const CHARS = [
  ['fufu','Fufu','Roh awan empuk yang membawa ketenangan.'],
 ].map(([id,name,desc])=>({id,name,desc}));
 export const charImg = (id,cls='') => { const c=CHARS.find(c=>c.id===id)||CHARS[0]; return `<img class="char ${cls}" src="assets/chars/${c.id}.webp" alt="${c.name}">`; };
-export const EMBLEMS = ['star','crown','gem','shield','key','lantern','medal','trophy'];
-export const emblem = (e,cls='') => `<img class="emblem ${cls}" src="assets/ui/${EMBLEMS.includes(e)?e:'star'}.webp" alt="emblem ${esc(e)}">`;
 
 // localStorage hanya untuk preferensi & pencapaian di perangkat ini.
 const KEY='kurovia';
-const blank=()=>({char:'zayn',sound:true,xp:0,correct:0,played:{},best:{},streak:0,history:[],battles:0});
+const blank=()=>({char:'zayn',sound:true,xp:0,correct:0,played:{},best:{},streak:0,history:[]});
 export const load=()=>{ try{return {...blank(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{return blank()} };
 export const save=p=>{ const s={...load(),...p}; try{localStorage.setItem(KEY,JSON.stringify(s))}catch{} return s; };
 

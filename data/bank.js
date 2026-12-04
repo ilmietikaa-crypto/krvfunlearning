@@ -592,8 +592,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -615,8 +614,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -638,8 +636,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -661,8 +658,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -684,8 +680,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -707,8 +702,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -730,8 +724,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -753,8 +746,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -776,8 +768,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 2 dan glosarium hlm. 123-125",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -799,8 +790,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -822,8 +812,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -845,8 +834,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -868,8 +856,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -891,8 +878,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -914,8 +900,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -937,8 +922,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -960,8 +944,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -983,8 +966,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1006,8 +988,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1029,8 +1010,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Kata kunci hlm. 27 dan glosarium hlm. 123-124",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1052,8 +1032,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1075,8 +1054,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1098,8 +1076,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1121,8 +1098,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1144,8 +1120,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1167,8 +1142,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1190,8 +1164,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1213,8 +1186,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1236,8 +1208,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1259,8 +1230,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1282,8 +1252,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1305,8 +1274,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "hlm. 76 dan glosarium hlm. 124-126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1328,8 +1296,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1351,8 +1318,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1374,8 +1340,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1397,8 +1362,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1420,8 +1384,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1443,8 +1406,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1466,8 +1428,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1489,8 +1450,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1512,8 +1472,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1535,8 +1494,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1558,8 +1516,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1581,8 +1538,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1604,8 +1560,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1627,8 +1582,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1650,8 +1604,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "word-match",
    "speed-challenge",
-   "mystery-box",
-   "battle"
+   "mystery-box"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1673,8 +1626,7 @@ export const QUESTIONS=[
   "jenisGame": [
    "picture-guess",
    "word-puzzle",
-   "missing-letters",
-   "battle"
+   "missing-letters"
   ],
   "halamanSumber": "Glosarium hlm. 126",
   "statusVerifikasi": "perlu-cocokkan-arab"
@@ -1695,8 +1647,7 @@ export const QUESTIONS=[
   "kesulitan": "easy",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 15",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1717,8 +1668,7 @@ export const QUESTIONS=[
   "kesulitan": "medium",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 15-16",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1739,8 +1689,7 @@ export const QUESTIONS=[
   "kesulitan": "medium",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 16",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1761,8 +1710,7 @@ export const QUESTIONS=[
   "kesulitan": "easy",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 17",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1783,8 +1731,7 @@ export const QUESTIONS=[
   "kesulitan": "medium",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 43",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1805,8 +1752,7 @@ export const QUESTIONS=[
   "kesulitan": "hard",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 43",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1827,8 +1773,7 @@ export const QUESTIONS=[
   "kesulitan": "medium",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 75",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1849,8 +1794,7 @@ export const QUESTIONS=[
   "kesulitan": "easy",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 103-104",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1871,8 +1815,7 @@ export const QUESTIONS=[
   "kesulitan": "hard",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 103-104",
   "statusVerifikasi": "sesuai-teks-indonesia"
@@ -1893,8 +1836,7 @@ export const QUESTIONS=[
   "kesulitan": "hard",
   "jenisGame": [
    "mystery-box",
-   "speed-challenge",
-   "battle"
+   "speed-challenge"
   ],
   "halamanSumber": "hlm. 103-104",
   "statusVerifikasi": "sesuai-teks-indonesia"

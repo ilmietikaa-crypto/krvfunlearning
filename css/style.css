@@ -8,9 +8,9 @@ bdi.ar{font-size:1.35em}
 nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;padding:8px 16px;background:var(--green);color:var(--cream);position:relative;z-index:5}
 nav div{display:flex;gap:4px;flex-wrap:wrap}nav a,nav button{text-decoration:none;font:700 14px Nunito,sans-serif;padding:7px 11px;border-radius:99px;background:none;border:0;color:inherit;cursor:pointer}
 nav a.on,nav a:hover{background:#ffffff26}.brand{font:800 24px 'Baloo 2';color:var(--gold)}
-body[data-page=screen] nav,body[data-page=game] nav,body[data-page=play] nav,body[data-page=host] nav{display:none}
+body[data-page=game] nav{display:none}
 .scene{min-height:calc(100vh - 56px);padding:24px 16px 60px;background:var(--sky) center/cover;position:relative;display:flex;flex-direction:column;align-items:center;gap:18px}
-body[data-page=game] .scene,body[data-page=screen] .scene,body[data-page=play] .scene,body[data-page=host] .scene{min-height:100vh}
+body[data-page=game] .scene{min-height:100vh}
 .btn{display:inline-block;border:0;border-radius:18px;padding:11px 24px;font-size:18px;font-weight:800;color:var(--green);background:var(--gold);box-shadow:0 6px 0 #c58f27,0 10px 18px #0002;cursor:pointer;text-decoration:none;text-align:center;transition:transform .1s}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c58f27}
 .btn.alt{background:var(--mint);box-shadow:0 6px 0 #6fb394}.btn.big{font-size:22px;padding:13px 32px}.btn.huge{font-size:28px;padding:16px 40px}
@@ -97,27 +97,7 @@ button.choice:disabled{cursor:default}.letter{background:#fff;border-radius:10px
 #fb{display:none}#fb.show{display:grid;place-items:center;position:fixed;inset:0;background:#1f332dcc;z-index:20;padding:16px;overflow:auto}
 .fbcard{background:var(--cream);border-radius:30px;padding:20px;display:flex;gap:16px;align-items:center;max-width:620px;max-height:92vh;overflow:auto;border-top:14px solid #79c9a4;animation:pop .3s}.no .fbcard{border-color:#ef8d6f}.fbcard .char{height:180px}.fbcard ul{padding-left:20px}.ans{font-size:20px}.pts{font:800 24px 'Baloo 2';color:#a66d10}
 @keyframes pop{from{transform:scale(.7);opacity:0}}
-/* battle */
-.arena{background-image:url(../assets/bg/arena.webp)}
-.doors{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;width:100%}.door{display:flex;flex-direction:column;gap:12px;align-items:center;width:min(330px,100%);padding:24px;border-radius:170px 170px 24px 24px;background:var(--lav);border:7px solid var(--cream);box-shadow:0 12px 0 #0002;text-align:center}.door.join{background:var(--mint)}.door label{width:100%}.door>img{height:90px}
-.join input{text-transform:uppercase;text-align:center;font-size:30px;letter-spacing:8px}
-.notice{text-align:center}.loading{background:var(--cream);padding:20px;border-radius:20px;font-weight:800}
-.codeplate{background:var(--cream);border-radius:26px;padding:10px 30px;text-align:center;font-weight:800;display:flex;flex-direction:column}.codeplate strong{font:800 clamp(52px,10vw,110px) 'Baloo 2';letter-spacing:10px;line-height:1.1}
-.lobby,.versus{display:flex;gap:18px;align-items:stretch;justify-content:center;width:100%;max-width:1100px;flex-wrap:wrap}.vs{align-self:center;font:800 34px 'Baloo 2';background:var(--gold);border-radius:50%;width:68px;height:68px;display:grid;place-items:center;flex:none}
-.team{flex:1 1 260px;max-width:420px;border-radius:30px;padding:16px;text-align:center;background:var(--mint);border:6px solid var(--cream)}.t-B{background:var(--peach)!important}.team ul{list-style:none}.team em{font-size:12px;background:var(--gold);border-radius:8px;padding:0 6px;font-style:normal}.team h2{overflow-wrap:anywhere}.team.empty{opacity:.75}
-.emblem{height:52px;width:52px;object-fit:contain;vertical-align:middle}.emblem.tiny{height:26px;width:26px}
-.ready{font-weight:800;border-radius:99px;background:#fff8}.ready.on{background:#7fd39a}
-.side{display:flex;gap:8px;align-items:center;background:var(--mint);border-radius:26px;padding:6px 18px;flex:1;min-width:0;border:4px solid var(--cream)}.side .char{height:96px;max-width:90px}.side div{display:flex;flex-direction:column;min-width:0}.side strong{font:800 40px 'Baloo 2';line-height:1.1}.side .emblem{height:30px;width:30px}.side b{overflow-wrap:anywhere}
-.progress{background:var(--cream);border-radius:99px;padding:3px 18px;font-weight:800;text-align:center}.bonus{color:#a23d8c}
-.qbox{display:flex;gap:16px;align-items:center;width:100%;max-width:1100px;flex-wrap:wrap;justify-content:center}.qbox .question{flex:1 1 280px}.qbox .pic{width:200px;margin:0}
-.opts{max-width:1100px}.why,.gains span{background:var(--cream);border-radius:16px;padding:8px 18px}.gains{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-weight:800}.gains .ok{background:#c6f0d5}.gains .no{background:#ffd0cc}
-.note{font-size:13px;background:#fff9;border-radius:99px;padding:0 12px}
-.screen{padding:16px 3vw;font-size:clamp(18px,1.6vw,28px)}.screen .question{font-size:clamp(28px,3.6vw,64px)}.screen .choice{font-size:clamp(22px,2.4vw,42px);min-height:11vh}.screen .side strong{font-size:clamp(40px,5vw,80px)}.screen .pic{width:min(28vh,320px)}.screen .timer{height:30px;max-width:1100px}.fs{position:fixed;right:8px;bottom:8px;opacity:.6}
-.trail{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.trail i{width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--green)}.trail i.done{background:var(--green)}.trail i.now{background:var(--gold)}
-.phone .opts{grid-template-columns:1fr}.mine{display:flex;gap:12px;align-items:center;background:var(--cream);border-radius:99px;padding:4px 22px}.mine .char{height:76px}.mine div{display:flex;flex-direction:column;font-weight:800}
-#reg{display:flex;flex-direction:column;gap:12px}fieldset{border:0;min-width:0}legend{font-weight:800}
-.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}.pick label{align-items:center;border:3px solid transparent;border-radius:16px;padding:4px;cursor:pointer;position:relative;background:#fff}.pick input{position:absolute;opacity:0}.pick label:has(:checked){border-color:#6b5bd2;background:var(--lav)}.pick label:has(:focus-visible){outline:3px solid #6b5bd2}.pick .char{height:70px;max-width:100%}
-.podium{display:flex;gap:18px;align-items:flex-end;justify-content:center;flex-wrap:wrap;width:100%}.step{display:flex;flex-direction:column;align-items:center;width:min(330px,100%)}.step .char{height:190px}.step .block{width:100%;text-align:center;background:var(--lav);border-radius:22px 22px 8px 8px;padding:12px;border-top:16px solid #a99be0}.step.first .block{background:#ffe7a8;border-color:var(--gold);padding-bottom:50px}.step strong{font:800 52px 'Baloo 2'}.step dl{display:grid;grid-template-columns:1fr auto;text-align:left;gap:2px 10px;font-size:15px}.step dd{font-weight:800}
+.center{text-align:center;font-weight:800}
 /* koleksi, papan, pencapaian */
 .collection{background:linear-gradient(#dcd5f5,#fff9f0)}
 .showcase{display:flex;gap:26px;align-items:center;justify-content:center;flex-wrap:wrap}.showcase>.char{height:300px;max-width:90vw}.showcase .parch{max-width:420px}
@@ -127,5 +107,3 @@ button.choice:disabled{cursor:default}.letter{background:#fff;border-radius:10px
 @media(max-width:700px){.path{grid-template-columns:1fr;gap:16px}.station:nth-child(even){transform:none}.thumb{width:76px;height:76px}.thumb img{max-height:50px;max-width:56px}.go{display:none}.fbcard{flex-direction:column;text-align:center}.fbcard .char{height:100px}#buddy .char{height:90px}.vs{width:48px;height:48px;font-size:22px}.runes .choice{width:110px}.side{padding:4px 8px}.side .char{height:60px;max-width:44px}.side strong{font-size:26px}.versus{flex-wrap:nowrap;gap:6px}.versus .vs{display:none}nav a,nav button{font-size:12px;padding:5px 7px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 #mus{position:fixed;right:10px;bottom:10px;z-index:15;border:3px solid var(--green);background:var(--cream);color:var(--green);border-radius:99px;padding:6px 14px;font:800 13px Nunito,sans-serif;cursor:pointer;box-shadow:0 4px 0 #0003}
-body[data-page=screen] .fs{bottom:56px}
-body[data-page=host] #mus,body[data-page=play] #mus{display:none}

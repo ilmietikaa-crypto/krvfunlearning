@@ -1,0 +1,1 @@
+Opsional: letakkan rekaman di sini dengan nama sesuai daftar-suara.csv (contoh V01.mp3).

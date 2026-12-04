@@ -2,7 +2,7 @@
 import {load,save} from './core.js';
 const au = new Audio(); au.loop = true;
 let want = null, unlocked = false;
-const TRACK = {game:'permainan', battle:'arena', screen:'arena', play:null};
+const TRACK = {game:'permainan'};
 function apply(){
  const on = load().music !== false && want;
  if(!on){ au.pause(); return; }
@@ -14,8 +14,6 @@ function apply(){
 }
 export function musicFor(page){
  want = page in TRACK ? TRACK[page] : 'petualangan';
- // satu sumber musik saja: panel host diam bila layar proyektor dipakai
- if(page==='host') want = null;
  apply();
 }
 export function initMusic(btn){

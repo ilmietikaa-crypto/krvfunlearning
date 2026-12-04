@@ -8,7 +8,7 @@ export const GAMES = [
  {id:'letters',name:'Missing Letters',sub:'Huruf Hilang',icon:'key',secs:30,n:8,desc:'Kembalikan huruf yang hilang beserta harakatnya.',how:['Lihat arti dan kata yang rumpang.','Pilih potongan huruf berharakat yang tepat.','Perhatikan harakatnya, bukan hanya bentuk huruf.']},
  {id:'sentence',name:'Sentence Builder',sub:'Susun Kalimat',icon:'lantern',secs:60,n:5,desc:'Susun papan kata menjadi kalimat dari buku.',how:['Seret atau ketuk kata untuk memasukkannya ke jembatan.','Susun dari kanan ke kiri.','Ketuk kata di jembatan untuk mengembalikannya.']},
  {id:'mystery',name:'Mystery Box',sub:'Peti Misteri',icon:'chest',secs:25,n:9,desc:'Buka peti: soal biasa, bonus, atau poin ganda.',how:['Pilih salah satu dari sembilan peti.','Isi peti bisa soal biasa, soal bonus (+50), atau poin ganda.','Isi peti baru diketahui setelah dibuka.']},
- {id:'listen',name:'Listen & Guess',sub:'Dengar & Tebak',icon:'crown',secs:25,n:8,desc:'Dengarkan suara sintesis perangkat atau ikuti mode kilat.',how:['Jika perangkat punya suara Arab, tekan tombol dengar.','Suara berasal dari mesin suara perangkat, bukan rekaman penutur asli.','Tanpa suara Arab, kata muncul sekilas lalu hilang (mode kilat).','Pilih arti yang tepat.']},
+ {id:'listen',name:'Listen & Guess',sub:'Dengar & Tebak',icon:'crown',secs:25,n:8,desc:'Dengarkan kata Arab, lalu tebak artinya.',how:['Tekan tombol Dengar untuk memutar kata.','Suara dibuat oleh komputer (browser atau perangkat), bukan penutur asli.','Tanpa suara Arab, kata muncul sekilas lalu hilang (mode kilat).','Pilih arti yang tepat.']},
  {id:'puzzle',name:'Arabic Word Puzzle',sub:'Rakit Kata',icon:'shield',secs:40,n:8,desc:'Rakit huruf hijaiyah menjadi kosakata utuh.',how:['Lihat artinya.','Ketuk huruf sesuai urutan, dimulai dari huruf pertama (kanan).','Ketuk slot untuk menghapus huruf.']},
  {id:'speed',name:'Speed Challenge',sub:'Kilat 60 Detik',icon:'hourglass',secs:60,n:1,desc:'Benar atau salah? Jawab sebanyak mungkin dalam 60 detik.',how:['Nilai apakah arti yang ditampilkan sesuai.','Tekan BENAR atau SALAH.','Nilai: 100 per jawaban tepat, bonus sampai 50 bila cepat.']},
 ];
@@ -35,6 +35,16 @@ function countdown(secs,onEnd){ const end=Date.now()+secs*1000; const bar=$('#tb
  id=setInterval(tick,100);timers.push(id);tick();
  return {left:()=>Math.max(0,(end-Date.now())/1000),stop:()=>clearInterval(id)}; }
 
+// Urutan sumber suara: berkas rekaman assets/audio/kata/<ID>.mp3, lalu suara Arab perangkat/browser.
+async function findSound(v){
+ const src=`assets/audio/kata/${v.id}.mp3`;
+ try{ const r=await fetch(src,{method:'HEAD'}); if(r.ok&&(r.headers.get('content-type')||'').startsWith('audio')){ const a=new Audio(src); return {label:'Rekaman suara.',play:()=>{a.currentTime=0;a.play().catch(()=>{})}}; } }catch{}
+ const synth=window.speechSynthesis; if(!synth)return null;
+ if(!synth.getVoices().length) await new Promise(ok=>{synth.addEventListener('voiceschanged',ok,{once:true});setTimeout(ok,1200)});
+ const list=synth.getVoices().filter(x=>x.lang?.toLowerCase().startsWith('ar'));
+ const voice=list.find(x=>/natural|neural|online/i.test(x.name))||list[0]; if(!voice)return null;
+ return {label:`Suara buatan komputer: ${esc(voice.name)}`,play:()=>{const u=new SpeechSynthesisUtterance(v.ar);u.voice=voice;u.lang=voice.lang;u.rate=.75;synth.cancel();synth.speak(u)}};
+}
 export function gamePage(root,id){
  const g=GAMES.find(g=>g.id===id); if(!g){location.hash='#/world';return}
  stopGame();
@@ -97,12 +107,13 @@ function run(root,g,items){
    shuffle($$('.tiles i')).forEach((t,i)=>later(()=>t.classList.add('gone'),250+i*500));
    const same=VOCAB.filter(x=>x.gambar&&x.ar!==v.ar&&x.bab===v.bab); const others=sample(same.length>=3?same:VOCAB.filter(x=>x.gambar&&x.ar!==v.ar),3).map(x=>x.ar);
    choices($('.choices'),shuffle([v.ar,...others]),v.ar,g.secs,`${v.ar} berarti ${v.arti}.`,{onDone:()=>$$('.tiles i').forEach(t=>t.classList.add('gone'))}); },
-  listen(v){ const voice=window.speechSynthesis?.getVoices().find(x=>x.lang?.toLowerCase().startsWith('ar'));
-   stage.innerHTML=`<div class="radio">${voice?'<button class="speaker" id="say" aria-label="Dengarkan kata">Dengar</button><p>Suara sintesis perangkat (bukan rekaman).</p>':'<div class="flash ar" dir="rtl" id="flash"></div><p>Perangkat ini tidak punya suara Arab. <b>Mode kilat:</b> ingat kata yang muncul.</p><button class="btn alt" id="peek">Lihat sekilas lagi</button>'}</div><div class="choices four"></div>`;
-   const say=()=>{const u=new SpeechSynthesisUtterance(v.ar);u.voice=voice;u.lang=voice.lang;u.rate=.75;speechSynthesis.cancel();speechSynthesis.speak(u)};
-   const flash=()=>{const f=$('#flash');if(!f)return;f.textContent=v.ar;later(()=>{if(f.isConnected)f.textContent='• • •'},1800)};
-   if(voice){$('#say').onclick=say;say()}else{$('#peek').onclick=flash;flash()}
-   choices($('.choices'),shuffle([v.arti,...wrongs(v,'arti')]),v.arti,g.secs,`Kata itu ${v.ar}, artinya ${v.arti}.`); },
+  listen(v){ stage.innerHTML='<div class="radio"></div><div class="choices four"></div>'; const box=$('.radio');
+   const ready=()=>choices($('.choices'),shuffle([v.arti,...wrongs(v,'arti')]),v.arti,g.secs,`Kata itu ${v.ar}, artinya ${v.arti}.`);
+   findSound(v).then(sound=>{ if(!box.isConnected)return;
+    if(sound){ box.innerHTML=`<button class="speaker" id="say" aria-label="Dengarkan kata">Dengar</button><p>${sound.label}</p>`; $('#say').onclick=sound.play; sound.play(); }
+    else { box.innerHTML='<div class="flash ar" dir="rtl" id="flash"></div><p>Perangkat ini tidak punya suara Arab. <b>Mode kilat:</b> ingat kata yang muncul.</p><button class="btn alt" id="peek">Lihat sekilas lagi</button>';
+     const flash=()=>{const f=$('#flash');f.textContent=v.ar;later(()=>{if(f.isConnected)f.textContent='• • •'},1800)}; $('#peek').onclick=flash; flash(); }
+    ready(); }); },
   letters(v){ const parts=clusters(v.ar); const start=v.ar.startsWith('ال')&&parts.length>4?2:0;
    const h=start+(Math.random()*(parts.length-start)|0); const ans=parts[h];
    const others=sample([...new Set(VOCAB.flatMap(x=>clusters(x.ar)))].filter(c=>c!==ans&&c.trim()&&c[0]!==ans[0]),3);

@@ -12,36 +12,16 @@ Koreksi dilakukan di `data/bank.js` (ubah di `VOCAB`/`SENTENCES` dan juga di `QU
 **Vercel:** unggah isi folder ke repositori GitHub, lalu di Vercel pilih *Add New > Project > Import*.
 Framework Preset: *Other*. Build Command dan Output Directory dibiarkan kosong.
 
-## Mengaktifkan Battle online (Firebase)
-Tanpa langkah ini, game solo jalan, tetapi Battle Arena dan peringkat kelompok nonaktif.
-1. https://console.firebase.google.com > buat project.
-2. *Build > Authentication > Sign-in method* > aktifkan **Anonymous**.
-3. *Build > Realtime Database > Create database* (mode locked).
-4. Tab **Rules**: tempel seluruh isi `database.rules.json`, lalu **Publish**.
-5. *Project settings > Your apps > Web* > salin `firebaseConfig` ke `config.js`
-   (`window.KUROVIA_FIREBASE = {...};`). Pastikan ada `databaseURL`.
-6. *Authentication > Settings > Authorized domains*: tambahkan domain Netlify/Vercel.
-7. Deploy ulang, lalu uji dengan 1 laptop dan 2 ponsel sebelum pelajaran.
+## Suara Listen & Guess
+Urutan yang dipakai: rekaman `assets/audio/kata/<ID>.mp3` (jika ada), lalu suara Arab bawaan browser/perangkat, lalu "mode kilat".
+Microsoft Edge biasanya menyediakan suara Arab bertanda "Natural" (buatan AI, perlu internet).
+Untuk suara yang sama di semua perangkat, buat MP3 per kata (lihat `daftar-suara.csv`) dan taruh di folder tersebut.
 
-## Alur pertandingan
-1. Guru: Battle > Buat Room. Biarkan tab host terbuka (menutupnya = kehilangan kendali room).
-2. Klik **Buka Layar Proyektor** dan tampilkan tab itu (gunakan *extend display* agar panel host tidak terlihat siswa).
-3. Perwakilan kelompok: Battle > masukkan kode > daftar > **Kami Siap**.
-4. Guru memulai, menutup soal, dan mengumumkan pemenang.
-
-Skor: benar 100, bonus kecepatan maks. 50, tantangan bonus +50, salah 0.
-
-## Struktur data
-`rooms/{kode}/meta | secret | state | teams/{A,B} | answers/{q0..}/{A,B}` dan `results/{kode}`.
-
-## Keamanan dan batasannya
-- Hanya host yang bisa menulis skor; kelompok hanya bisa menjawab sekali per soal sebelum waktu habis (diatur Rules).
-- Bank soal berada di sisi browser. Siswa yang paham teknis bisa membaca kuncinya.
-- Siapa pun yang membuka situs bisa membuat room dan hasilnya masuk leaderboard.
+Skor, leaderboard, dan pencapaian disimpan di perangkat masing-masing.
 
 ## Audio dan gambar
 - Musik latar: komposisi asli yang disintesis dengan kode (`assets/audio`).
-- Listen & Guess memakai suara Arab bawaan perangkat (sintesis). Jika tidak ada, tampil "mode kilat". Tidak ada rekaman penutur.
+- Paket ini belum berisi rekaman kata.
 - Karakter, latar, ikon: dipotong dari gambar yang kamu kirim. Gambar kosakata: ilustrasi SVG buatan proyek (18 kata).
 - Reaksi/menang/kalah karakter berupa animasi gerak, bukan pose gambar baru.
 - Font dimuat dari Google Fonts (perlu internet).
