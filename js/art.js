@@ -1,0 +1,23 @@
+// Ilustrasi kosakata: SVG asli buatan proyek (gaya tanah liat lembut).
+const O = 'stroke="#365C50" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"';
+const P = {
+ book:`<path d="M100 55Q65 35 25 48V155Q65 142 100 162Q135 142 175 155V48Q135 35 100 55Z" fill="#FFF9F0" ${O}/><path d="M100 55V162M42 75Q62 70 83 79M42 100Q62 95 83 104M117 79Q138 70 158 75M117 104Q138 95 158 100" fill="none" ${O}/>`,
+ pencil:`<path d="M40 165Q90 140 120 172T180 165" fill="none" ${O}/><path d="M45 140L55 105L135 25Q148 15 162 30Q175 44 165 55L85 135Z" fill="#F6C453" ${O}/><path d="M55 105L85 135M120 40L150 70" fill="none" ${O}/>`,
+ palette:`<path d="M100 28C45 28 20 70 25 108s45 66 85 62c25-3 5-27 22-37s46 8 45-33C175 55 145 28 100 28Z" fill="#E9B98B" ${O}/><circle cx="65" cy="75" r="13" fill="#EF8D8D"/><circle cx="108" cy="62" r="13" fill="#8DC8EF"/><circle cx="142" cy="85" r="13" fill="#9ED9A8"/><circle cx="62" cy="120" r="13" fill="#B9A6EE"/>`,
+ camera:`<rect x="25" y="60" width="150" height="105" rx="20" fill="#8CC7B5" ${O}/><path d="M65 60L78 38H122L135 60Z" fill="#FFD1BC" ${O}/><circle cx="100" cy="112" r="35" fill="#FFF9F0" ${O}/><circle cx="100" cy="112" r="18" fill="#5A8FC0"/><circle cx="151" cy="82" r="7" fill="#F6C453"/>`,
+ pot:`<path d="M75 55q-15-18 0-35M105 55q-15-18 0-35M135 55q-15-18 0-35" fill="none" ${O}/><path d="M40 90H160V140Q158 172 125 172H75Q42 172 40 140Z" fill="#EF9A7C" ${O}/><rect x="30" y="70" width="140" height="22" rx="10" fill="#FFD1BC" ${O}/><path d="M40 108H18M160 108H182" ${O}/>`,
+ plant:`<path d="M100 130V70" ${O}/><path d="M100 90C65 95 45 75 42 48C75 45 98 60 100 90ZM100 75C102 42 125 25 160 28C158 62 135 78 100 75Z" fill="#9ED98B" ${O}/><path d="M25 175Q100 100 175 175Z" fill="#B98262" ${O}/>`,
+ volley:`<path d="M20 155H180M30 155V185M170 155V185M60 155V185M100 155V185M140 155V185M20 172H180" ${O}/><circle cx="100" cy="82" r="60" fill="#FFF3C4" ${O}/><path d="M100 22Q70 70 100 82Q150 90 155 112M100 82Q80 125 55 130M100 82Q125 45 152 52" fill="none" ${O}/>`,
+ paddle:`<path d="M78 125L45 172Q38 182 52 188L62 190L100 138Z" fill="#E9B98B" ${O}/><circle cx="108" cy="85" r="58" fill="#EF8D8D" ${O}/><circle cx="165" cy="155" r="17" fill="#fff" ${O}/>`,
+ swim:`<circle cx="125" cy="80" r="25" fill="#F2C29B" ${O}/><path d="M104 72Q125 45 148 72" fill="#B9A6EE" ${O}/><path d="M100 115Q60 40 35 100" fill="none" stroke="#F2C29B" stroke-width="18" stroke-linecap="round"/><path d="M15 120q22-20 43 0t42 0t43 0t42 0V180H15Z" fill="#8DC8EF" ${O}/><path d="M30 150q18-14 36 0t36 0t36 0t36 0" fill="none" stroke="#fff" stroke-width="5"/>`,
+ target:`<path d="M60 150L40 188M130 150L150 188" ${O}/><circle cx="95" cy="95" r="70" fill="#fff" ${O}/><circle cx="95" cy="95" r="47" fill="#8DC8EF"/><circle cx="95" cy="95" r="24" fill="#EF8D8D"/><path d="M95 95L172 30M158 25L172 30L177 45" fill="none" ${O}/>`,
+ bike:`<circle cx="52" cy="135" r="38" fill="#CDE6F7" ${O}/><circle cx="150" cy="135" r="38" fill="#CDE6F7" ${O}/><path d="M52 135L85 80H138L103 135H52M85 80L103 135M150 135L132 60H152M72 70H98" fill="none" stroke="#D96C5F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`,
+ ear:`<path d="M60 90C58 45 85 22 115 25s55 30 45 70c-7 28-30 30-32 55s-45 40-58 8" fill="#F2C29B" ${O}/><path d="M85 90c0-45 55-45 48-3-4 20-28 16-23 42" fill="none" ${O}/>`,
+ eye:`<path d="M18 105Q100 25 182 105Q100 180 18 105Z" fill="#fff" ${O}/><circle cx="100" cy="103" r="36" fill="#9B6B4A" ${O}/><circle cx="100" cy="103" r="16" fill="#2B2220"/><circle cx="112" cy="91" r="8" fill="#fff"/><path d="M45 62L35 45M100 62V35M155 62L167 45" ${O}/>`,
+ nose:`<path d="M100 25C96 75 62 105 55 128C45 160 78 165 85 155Q100 180 115 155C122 165 155 160 145 128C138 105 118 80 118 45" fill="#F2C29B" ${O}/>`,
+ hand:`<path d="M65 175Q45 140 28 108Q22 90 38 90L62 115V45Q73 28 84 45V95V28Q96 12 108 28V95V35Q120 20 132 37V100V55Q146 42 154 60V125Q150 165 130 175Z" fill="#F2C29B" ${O}/>`,
+ foot:`<path d="M75 20V95Q72 125 45 140Q25 165 55 175H155Q182 170 168 148Q135 135 128 105V20" fill="#F2C29B" ${O}/><path d="M168 155H152M150 172V160M132 174V163" ${O}/>`,
+ thermo:`<path d="M80 35a18 18 0 0136 0V115a36 36 0 11-36 0Z" fill="#fff" ${O}/><circle cx="98" cy="146" r="22" fill="#EF6F6C"/><path d="M98 140V55" stroke="#EF6F6C" stroke-width="13" stroke-linecap="round"/><path d="M135 55h25M135 80h18M135 105h25" ${O}/>`,
+ hospital:`<rect x="35" y="65" width="130" height="115" rx="8" fill="#FFF9F0" ${O}/><path d="M25 70L100 22L175 70Z" fill="#CDE6F7" ${O}/><path d="M88 78h24v18h18v24h-18v18H88v-18H70V96h18Z" fill="#EF6F6C"/><rect x="84" y="145" width="32" height="35" fill="#8CC7B5" ${O}/>`,
+};
+export const picture = (k) => `<svg viewBox="0 0 200 200" role="img" aria-label="gambar soal">${P[k]||''}</svg>`;
